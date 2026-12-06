@@ -1,0 +1,1 @@
+A weekly school timetable app built in Python with Tkinter. Create subjects once, place them on the grid and move them with drag and drop. It supports double lessons, A/B weeks, a live bar showing the current and next lesson, statistics, undo/redo, PNG and PDF export, and dark and light themes.
